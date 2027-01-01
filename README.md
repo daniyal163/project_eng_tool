@@ -1,7 +1,17 @@
 # 🎓 CampusPay — Practical TDD Relay Lab (CM3)
 
 Welcome to the **CampusPay** engineering lab for **Engineering Tools (EPITA)**!  
-In this lab, your team of 3 engineers will build and test a student digital wallet and payment service using strict **Test-Driven Development (TDD)** and **PyTest**.
+In this lab, our team of 3 engineers builds and tests a student digital wallet and payment service using strict **Test-Driven Development (TDD)** and **PyTest**.
+
+---
+
+## 👥 Team Members
+
+| Role      | Full Name       | EPITA Email              | Writes tests (RED) | Implements (GREEN) |
+|-----------|-----------------|--------------------------|--------------------|--------------------|
+| Student A | Talal Muzaffar  | talal.muzaffar@epita.fr  | Cycle 1            | Cycle 3            |
+| Student B | Daniyal Hussain | daniyal.hussain@epita.fr | Cycle 2            | Cycle 1            |
+| Student C | Mackenzie Wood  | mackenzie.wood@epita.fr  | Cycle 3            | Cycle 2            |
 
 ---
 
@@ -24,9 +34,9 @@ uv run pytest --cov=src --cov-branch --cov-report=term-missing
 
 ## 🔁 The TDD Relay Workflow
 
-Your team works in a strict **Red-Green-Refactor Ping-Pong Relay**:
+Our team works in a strict **Red-Green-Refactor Ping-Pong Relay**:
 
-```
+```text
 +-----------------------------------------------------------------------------------------+
 |  [Cycle 1 : Models & Parametrize]                                                       |
 |    • Student A writes tests in tests/test_wallet.py (RED)                               |
@@ -34,15 +44,15 @@ Your team works in a strict **Red-Green-Refactor Ping-Pong Relay**:
 |                                                                                         |
 |  [Cycle 2 : In-Memory Store & Fixtures]                                                 |
 |    • Student B writes tests in tests/test_repository.py & conftest.py (RED)             |
-|    • Student C implements store in src/campuspay/repository.py (GREEN)                 |
+|    • Student C implements store in src/campuspay/repository.py (GREEN)                  |
 |                                                                                         |
 |  [Cycle 3 : Mocking & Services]                                                         |
-|    • Student C writes tests in tests/test_service.py using monkeypatch (RED)           |
+|    • Student C writes tests in tests/test_service.py using monkeypatch (RED)            |
 |    • Student A implements service in src/campuspay/service.py (GREEN)                   |
 |                                                                                         |
 |  [Cycle 4 : Coverage & Quality Gate]                                                    |
 |    • All three engineers run: uv run pytest --cov=src --cov-branch                      |
-|    • Target: Reach >= 85% branch coverage!                                             |
+|    • Target: Reach >= 85% branch coverage!                                              |
 +-----------------------------------------------------------------------------------------+
 ```
 
@@ -50,25 +60,25 @@ Your team works in a strict **Red-Green-Refactor Ping-Pong Relay**:
 
 ## 📝 Commit Conventions
 
-Every stage must be evidenced in your Git commit history:
+Every stage must be evidenced in the Git commit history:
 
 ```bash
-# Student A (RED)
+# Talal, Student A (RED)
 git commit -m "test(cycle1): add tests for wallet validation and parametrized discounts"
 
-# Student B (GREEN)
+# Daniyal, Student B (GREEN)
 git commit -m "feat(cycle1): implement wallet validation and discount calculation"
 
-# Student B (RED)
+# Daniyal, Student B (RED)
 git commit -m "test(cycle2): add repo fixtures and atomic transfer tests"
 
-# Student C (GREEN)
+# Mackenzie, Student C (GREEN)
 git commit -m "feat(cycle2): implement WalletRepository in-memory store and transfer"
 
-# Student C (RED)
+# Mackenzie, Student C (RED)
 git commit -m "test(cycle3): add mocked notification and payment integration tests"
 
-# Student A (GREEN)
+# Talal, Student A (GREEN)
 git commit -m "feat(cycle3): implement resilient PaymentService"
 
 # All together
@@ -76,11 +86,3 @@ git commit -m "chore(cycle4): reach 90% branch coverage"
 ```
 
 ---
-
-## 🏆 Submission
-
-When completed:
-1. Push your code to your team's GitHub repository.
-2. In your running `guelmimcq` terminal prompt, paste your GitHub repository URL:
-   `https://github.com/<your-username>/campuspay`
-3. Prepare for your **30-minute individual checkout** with the instructor!
